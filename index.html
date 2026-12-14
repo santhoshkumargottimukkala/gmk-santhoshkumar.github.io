@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Santhosh Kumar Gottimukkala, Java Full Stack Developer</title>
+<meta name="claude:search" content="Personal portfolio website of a Java full stack software engineer, covering experience, projects, skills, education and certifications. Visitors read the career summary, see an architecture diagram of the microservices he builds, and scan a project timeline. Styled like an engineering datasheet with a cobalt title band, crisp grid panels and a dark mode. A developer resume site or personal homepage.">
+<meta name="description" content="Santhosh Kumar Gottimukkala, Java Full Stack Developer in Hyderabad. Spring Boot microservices, REST APIs, React, AWS and Azure. 4+ years at Indium Software.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0c0f1a,#e8ecf8);--mute:light-dark(#4a5168,#9aa3bd);--line:light-dark(#d5dcf2,#232a44);--zone:light-dark(#eef2ff,#11172b);--cob:light-dark(#1240e0,#1a3bb8);--cobink:light-dark(#1240e0,#7d9bff);--hd:'Space Grotesk',system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--hd);font-weight:600;line-height:1.1;margin:0}
+h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.01em}
+a{color:var(--cobink)}a:focus-visible,button:focus-visible{outline:3px solid #ffb400;outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(56px,8vw,96px) 0;border-top:1px solid var(--line)}
+.lead{color:var(--mute);max-width:62ch;margin:12px 0 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:var(--cob);color:#fff;border-bottom:1px solid rgba(255,255,255,.18)}
+nav .wrap{display:flex;align-items:center;gap:24px;min-height:60px}
+nav .me{font-family:var(--hd);font-weight:700;font-size:18px;color:#fff;text-decoration:none;margin-right:auto;white-space:nowrap}
+nav .links{display:flex;gap:4px;overflow-x:auto}
+nav .links a{color:#fff;text-decoration:none;font-size:15px;padding:10px 12px;border-radius:6px;white-space:nowrap}
+nav .links a:hover{background:rgba(255,255,255,.14)}
+@media(max-width:760px){nav .links{display:none}}
+</style>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="me" href="#top">Santhosh Kumar G.</a>
+    <div class="links">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+.hero{background:var(--cob);color:#fff;padding:clamp(40px,6vw,80px) 0 0}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(38px,6vw,64px);line-height:1.02;letter-spacing:-.02em}
+.hero .role{font-family:var(--hd);font-size:clamp(19px,2.2vw,24px);font-weight:500;margin:16px 0 0;color:#dbe3ff}
+.hero p.sum{max-width:54ch;margin:20px 0 0;color:#eef2ff;font-size:17px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:8px;font-weight:600;text-decoration:none;font-size:16px}
+.btn.solid{background:#fff;color:#1240e0}
+.btn.ghost{border:1.5px solid rgba(255,255,255,.7);color:#fff}
+.btn:hover{transform:translateY(-1px)}
+.loc{margin-top:18px;font-size:15px;color:#c9d4ff}
+.arch{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:18px}
+.arch svg{width:100%;height:auto;display:block}
+.arch figcaption{font-size:14px;color:#c9d4ff;margin-top:10px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(40px,6vw,72px);border-top:1px solid rgba(255,255,255,.25)}
+.facts div{padding:22px 20px 26px 0}
+.facts div+div{padding-left:20px;border-left:1px solid rgba(255,255,255,.25)}
+.facts b{display:block;font-family:var(--hd);font-size:clamp(28px,3.6vw,42px);font-weight:600;line-height:1}
+.facts span{display:block;margin-top:8px;font-size:14px;color:#dbe3ff}
+@media(max-width:900px){.hero .top{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(3){padding-left:0;border-left:0}.facts div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.25)}}
+</style>
+<header class="hero" id="top">
+  <div class="wrap top">
+    <div>
+      <h1>Santhosh Kumar Gottimukkala</h1>
+      <p class="role">Java Full Stack Developer: Spring Boot, microservices, REST APIs, AWS and Azure</p>
+      <p class="sum">I build secure Spring Boot microservices, React front ends and REST APIs for financial services clients. For 4+ years at Indium Software I have shipped and supported the client and advisor portals of a global wealth management platform, and I use GitHub Copilot and agentic AI tools to code, test and debug faster.</p>
+      <div class="cta">
+        <a class="btn solid" href="mailto:gottimukkalasanthoshkumar@gmail.com">Email me</a>
+        <a class="btn ghost" href="#projects">See my work</a>
+      </div>
+      <p class="loc">Hyderabad, India. Open to full-time roles, hybrid or in office, and to relocating.</p>
+    </div>
+    <figure class="arch" style="margin:0">
+      <svg viewBox="0 0 460 330" role="img" aria-label="Architecture of the portal platform: client and advisor portals call Spring Boot microservices for authentication, accounts, notifications, documents and content, which use Azure Service Bus, SendGrid and SQL with Blob Storage.">
+        <g font-family="Space Grotesk, sans-serif" font-size="14" text-anchor="middle">
+          <g fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="1.4">
+            <rect x="40" y="10" width="170" height="44" rx="8"/><rect x="250" y="10" width="170" height="44" rx="8"/>
+          </g>
+          <g fill="#fff"><text x="125" y="37">Client portal</text><text x="335" y="37">Advisor portal</text></g>
+          <g stroke="#fff" stroke-width="1.4" fill="none" opacity=".8">
+            <path d="M125 54V80M335 54V80M10 80H450M80 80V100M230 80V100M380 80V100"/>
+            <path d="M80 214V240M230 214V240M380 214V240M10 240H450M80 240V264M230 264V240M380 240V264"/>
+          </g>
+          <text x="230" y="74" fill="#c9d4ff" font-size="12">REST APIs</text>
+          <g fill="#fff">
+            <rect x="10" y="100" width="140" height="44" rx="8"/><rect x="160" y="100" width="140" height="44" rx="8"/><rect x="310" y="100" width="140" height="44" rx="8"/>
+            <rect x="10" y="170" width="140" height="44" rx="8"/><rect x="160" y="170" width="140" height="44" rx="8"/>
+          </g>
+          <rect x="310" y="170" width="140" height="44" rx="8" fill="none" stroke="#fff" stroke-dasharray="4 4"/>
+          <g fill="#1240e0" font-weight="600">
+            <text x="80" y="127">Authentication</text><text x="230" y="127">Accounts</text><text x="380" y="127">Notifications</text>
+            <text x="80" y="197">Documents</text><text x="230" y="197">Content</text>
+          </g>
+          <text x="380" y="197" fill="#fff">+ 7 more services</text>
+          <text x="230" y="162" fill="#c9d4ff" font-size="12">Spring Boot microservices</text>
+          <g fill="none" stroke="#fff" stroke-width="1.4" stroke-dasharray="5 4">
+            <rect x="10" y="264" width="140" height="52" rx="8"/><rect x="160" y="264" width="140" height="52" rx="8"/><rect x="310" y="264" width="140" height="52" rx="8"/>
+          </g>
+          <g fill="#fff"><text x="80" y="295">Azure Service Bus</text><text x="230" y="295">SendGrid email</text><text x="380" y="295">SQL + Blob Storage</text></g>
+        </g>
+      </svg>
+      <figcaption>The platform I work on today: 12+ Spring Boot services behind the Franklin Templeton client and advisor portals.</figcaption>
+    </figure>
+  </div>
+  <div class="wrap">
+    <div class="facts">
+      <div><b>4+ years</b><span>Java full stack engineering</span></div>
+      <div><b>12+</b><span>Spring Boot microservices maintained</span></div>
+      <div><b>45–50%</b><span>Faster delivery with AI-assisted development</span></div>
+      <div><b>Spot Award</b><span>Indium Software, Oct 2023</span></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.xhead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 24px;align-items:end;margin-top:36px;padding:24px;background:var(--zone);border:1px solid var(--line);border-radius:12px 12px 0 0}
+.xhead h3{font-size:24px}
+.xhead .when{font-family:var(--hd);font-weight:500;color:var(--cobink)}
+.xhead p{margin:4px 0 0;color:var(--mute)}
+.tl{border:1px solid var(--line);border-top:0;border-radius:0 0 12px 12px;padding:20px 24px 24px}
+.tl .row{display:grid;grid-template-columns:minmax(120px,220px) minmax(0,1fr);gap:16px;align-items:center;padding:8px 0}
+.tl .name{font-size:15px;font-weight:600}
+.tl .name small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.track{position:relative;height:26px;background:var(--zone);border-radius:4px}
+.bar{position:absolute;top:0;bottom:0;background:var(--cob);border-radius:4px}
+.bar.soft{background:light-dark(#9fb3f5,#2d4596)}
+.years{position:relative;height:22px;margin-left:calc(min(220px,max(120px,30%)) + 16px);font-size:13px;color:var(--mute)}
+.years span{position:absolute;top:0;transform:translateX(-50%)}
+.years span:first-child{transform:none}
+@media(max-width:600px){.tl .row{grid-template-columns:minmax(0,1fr);gap:6px}.years{margin-left:0}}
+</style>
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="lead">One company since the start of my career, working across client delivery, production support and internal R&amp;D.</p>
+    <div class="xhead">
+      <div>
+        <h3>Software Engineer, Indium Software</h3>
+        <p>Hyderabad, India. Full-time.</p>
+      </div>
+      <div class="when">Apr 2022 – Present</div>
+    </div>
+    <div class="tl" aria-label="Project timeline at Indium Software">
+      <div class="years" aria-hidden="true">
+        <span style="left:0">Apr 2022</span><span style="left:15.8%">2023</span><span style="left:36.8%">2024</span><span style="left:57.9%">2025</span><span style="left:78.9%">2026</span>
+      </div>
+      <div class="row"><div class="name">Indium Software<small>Apr 2022 – Present</small></div><div class="track"><div class="bar soft" style="left:0;width:100%"></div></div></div>
+      <div class="row"><div class="name">BOOK-IT room booking<small>Jan – Apr 2023</small></div><div class="track"><div class="bar" style="left:15.8%;width:7%"></div></div></div>
+      <div class="row"><div class="name">ESG Report Automation<small>May 2023 – Dec 2024</small></div><div class="track"><div class="bar" style="left:22.8%;width:35.1%"></div></div></div>
+      <div class="row"><div class="name">FTCI client and employee portals<small>Jun 2023 – Present</small></div><div class="track"><div class="bar" style="left:24.6%;width:75.4%"></div></div></div>
+      <div class="row"><div class="name">LIFTR Accelerator<small>Jan – May 2025</small></div><div class="track"><div class="bar" style="left:57.9%;width:8.8%"></div></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.proj{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(20px,4vw,56px);padding:40px 0;border-bottom:1px solid var(--line)}
+.proj:last-child{border-bottom:0;padding-bottom:0}
+.proj h3{font-size:clamp(22px,2.6vw,28px)}
+.proj .meta{margin:10px 0 0;color:var(--mute);font-size:15px}
+.proj .meta b{color:var(--cobink);font-weight:600;display:block;font-family:var(--hd)}
+.proj ul{margin:0;padding-left:20px}
+.proj li{margin:0 0 10px;max-width:72ch}
+.proj li::marker{color:var(--cobink)}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px;padding:0;list-style:none}
+.stack li{margin:0;padding:4px 10px;font-size:13px;background:var(--zone);border:1px solid var(--line);border-radius:5px}
+.win{margin-top:16px;padding:12px 16px;border-left:4px solid #ffb400;background:var(--zone);font-size:15px}
+@media(max-width:800px){.proj{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="lead">Client and internal work delivered at Indium Software.</p>
+
+    <article class="proj">
+      <div>
+        <h3>FTCI client and employee portals</h3>
+        <p class="meta"><b>Jun 2023 – Present</b>Client: Franklin Templeton</p>
+      </div>
+      <div>
+        <ul>
+          <li>Develop and maintain 12+ Spring Boot microservices (Authentication, Accounts, Notifications, Documents, Content) that power the client and advisor portals of an enterprise wealth management platform.</li>
+          <li>Design secure REST APIs for financial data access, including enhancements for Putnam Fiduciary Trust Company International (PFTCI).</li>
+          <li>Deliver portal features: investment portfolio tracking, real-time performance analytics, financial planning tools, secure advisor messaging and compliance access.</li>
+          <li>Played a key role in building CMX (Client Meeting Experience), a real-time meeting-prep tool that brings CRM and financial systems together.</li>
+          <li>Used GitHub Copilot and AgentAI assistants for service development, JUnit/Mockito test writing and documentation, raising delivery velocity by 45–50%.</li>
+          <li>Integrated Azure Service Bus and SendGrid for asynchronous messaging and email notifications, with high test coverage tracked in JaCoCo.</li>
+          <li>Own production incidents end to end: triage, prioritise and resolve within SLA. Run root cause analysis on recurring defects such as data mismatches, slow APIs and timeouts, and ship permanent fixes.</li>
+          <li>Prepare release builds, validate deployments with QA and DevOps, and run post-release checks. Lead Scrum ceremonies with UI, QA and product teams, speeding up feature delivery by 25%.</li>
+        </ul>
+        <ul class="stack"><li>Java</li><li>Spring Boot</li><li>Microservices</li><li>REST APIs</li><li>SQL</li><li>Azure Service Bus</li><li>Azure Blob Storage</li><li>SendGrid</li><li>JUnit</li><li>JaCoCo</li><li>SonarQube</li><li>Git</li><li>JIRA</li></ul>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div>
+        <h3>LIFTR Accelerator</h3>
+        <p class="meta"><b>Jan – May 2025</b>Internal R&amp;D, Indium Software</p>
+      </div>
+      <div>
+        <ul>
+          <li>Benchmarked Spring Native, Quarkus and Micronaut on performance, startup time and resource use with GraalVM and real-world API simulations.</li>
+          <li>Built scalable backend modules on MySQL and PostgreSQL, and data ingestion pipelines that processed billions of records from CSV files.</li>
+          <li>Tested with JUnit and Mockito; documented and tested APIs with Swagger UI and Postman.</li>
+          <li>Published a technical blog comparing the Java frameworks and ran a Micronaut webinar to upskill the team.</li>
+        </ul>
+        <ul class="stack"><li>Java</li><li>Spring Native</li><li>Quarkus</li><li>Micronaut</li><li>GraalVM</li><li>MySQL</li><li>PostgreSQL</li><li>JUnit</li><li>Mockito</li><li>Swagger UI</li><li>Postman</li></ul>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div>
+        <h3>ESG Report Automation</h3>
+        <p class="meta"><b>May 2023 – Dec 2024</b>Client: Franklin Templeton</p>
+      </div>
+      <div>
+        <ul>
+          <li>Developed a Spring Boot microservices platform that automates the generation of Environmental, Social and Governance (ESG) reports.</li>
+          <li>Owned backend delivery: Java code, SQL queries, Azure data retrieval, code reviews and test cases.</li>
+          <li>Added SonarQube and JUnit/JaCoCo to the CI/CD pipelines, automating build, test and deployment and catching issues early.</li>
+          <li>Diagnosed the root causes of moderate to complex software and system issues.</li>
+        </ul>
+        <p class="win">Earned a Spot Award (Oct 2023) for outstanding performance on this project.</p>
+        <ul class="stack"><li>Java</li><li>Spring Boot</li><li>Microservices</li><li>SQL</li><li>Azure</li><li>JUnit</li><li>JaCoCo</li><li>SonarQube</li><li>CI/CD</li><li>Git</li><li>JIRA</li></ul>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div>
+        <h3>BOOK-IT room booking system</h3>
+        <p class="meta"><b>Jan – Apr 2023</b>Internal, Indium Software</p>
+      </div>
+      <div>
+        <ul>
+          <li>Built backend services in Go with REST APIs for room availability, reservations, booking management and user authentication.</li>
+          <li>Wrote SQL queries and unit tests, and took part in requirements, design and Agile ceremonies.</li>
+        </ul>
+        <ul class="stack"><li>Go</li><li>REST APIs</li><li>SQL</li><li>Unit testing</li><li>JIRA</li></ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<style>
+#skills{background:var(--zone)}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:36px}
+.sk div{background:var(--bg);padding:22px 24px}
+.sk h3{font-size:18px;color:var(--cobink)}
+.sk p{margin:8px 0 0;font-size:15px}
+</style>
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <p class="lead">The tools I use day to day on production systems.</p>
+    <div class="sk">
+      <div><h3>Languages</h3><p>Java, Core Java, J2EE, Go, SQL, JavaScript, TypeScript, HTML5, CSS3, XML</p></div>
+      <div><h3>Frameworks</h3><p>Spring Boot, Spring MVC, Spring Data JPA, Hibernate, JPA, Quarkus, Micronaut, GraalVM, JSP, ReactJS, Bootstrap</p></div>
+      <div><h3>Architecture</h3><p>Microservices, RESTful APIs, REST integration, asynchronous messaging, OOP, data structures and algorithms</p></div>
+      <div><h3>AI-assisted engineering</h3><p>GitHub Copilot, AgentAI copilots, LLM API integration, RAG implementation, AI-assisted debugging and refactoring, prompt engineering for code generation</p></div>
+      <div><h3>Cloud and DevOps</h3><p>AWS, Microsoft Azure (Service Bus, Blob Storage), Docker, CI/CD pipelines, Git, Bitbucket, SendGrid, Linux</p></div>
+      <div><h3>Databases</h3><p>MySQL, PostgreSQL, H2, Snowflake</p></div>
+      <div><h3>Testing and quality</h3><p>JUnit, Mockito, JaCoCo, SonarQube, integration testing, Postman, Swagger UI</p></div>
+      <div><h3>Production support (ITIL)</h3><p>Incident, problem, release and service management, root cause analysis, SLA ownership</p></div>
+      <div><h3>Ways of working</h3><p>Agile/Scrum, SDLC, code reviews, JIRA, IntelliJ IDEA, Eclipse, VS Code, Apache Tomcat</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.edu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);margin-top:36px}
+.deg{padding:20px 0;border-top:2px solid var(--cob)}
+.deg+.deg{border-top-width:1px;border-top-color:var(--line)}
+.deg h3{font-size:20px}
+.deg p{margin:6px 0 0;color:var(--mute);font-size:15px}
+.deg .yr{font-family:var(--hd);color:var(--cobink);font-weight:500}
+.certs{list-style:none;padding:0;margin:0}
+.certs li{padding:12px 0;border-top:1px solid var(--line);font-size:15px}
+.certs li:first-child{border-top:2px solid var(--cob)}
+.certs span{color:var(--mute)}
+.edu h3.sub{font-size:15px;color:var(--mute);font-family:Inter,sans-serif;font-weight:600;margin-bottom:10px}
+@media(max-width:800px){.edu{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="education">
+  <div class="wrap">
+    <h2>Education and certifications</h2>
+    <div class="edu">
+      <div>
+        <h3 class="sub">Education</h3>
+        <div class="deg"><p class="yr">2021 – 2023</p><h3>M.Sc. Computer Science</h3><p>Satavahana University, Karimnagar. CGPA 7.08/10</p></div>
+        <div class="deg"><p class="yr">2018 – 2021</p><h3>B.Sc. Mathematics, Statistics and Computer Science</h3><p>Kakatiya Govt. College, Warangal. CGPA 7.12/10</p></div>
+        <div class="deg"><p class="yr">Oct 2023</p><h3>Spot Award, Indium Software</h3><p>Outstanding performance on ESG Report Automation for Franklin Templeton.</p></div>
+      </div>
+      <div>
+        <h3 class="sub">Certifications</h3>
+        <ul class="certs">
+          <li>Introduction to Git and GitHub Copilot <span>Microsoft</span></li>
+          <li>Spring Boot 3, Spring 6 and Hibernate <span>Udemy</span></li>
+          <li>Java OOP, Basics to Advanced <span>Udemy</span></li>
+          <li>Starting with Quarkus <span>Udemy</span></li>
+          <li>Deploy Java Spring Apps Online to Amazon Cloud (AWS) <span>Udemy</span></li>
+          <li>Docker for Java Developers <span>Udemy</span></li>
+          <li>Go: The Complete Developer’s Guide <span>Udemy</span></li>
+          <li>Master Software Testing, Jira and Agile <span>Udemy</span></li>
+          <li>Go (Basic) <span>HackerRank</span></li>
+          <li>Core Java, J2EE, SQL and Web Technologies <span>Qspiders / Jspiders</span></li>
+          <li>MATLAB Onramp <span>MathWorks</span></li>
+          <li>PGDCA <span>Softech Computers</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#contact{background:var(--cob);color:#fff;border-top:0}
+#contact h2{font-size:clamp(30px,5vw,52px);max-width:18ch}
+#contact p{color:#dbe3ff;max-width:56ch;margin:16px 0 0}
+.cl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:36px}
+.cl a,.cl div{display:block;padding:18px 20px;border:1px solid rgba(255,255,255,.35);border-radius:10px;color:#fff;text-decoration:none;overflow-wrap:anywhere}
+.cl a:hover{background:rgba(255,255,255,.1)}
+.cl small{display:block;color:#c9d4ff;font-size:13px;margin-bottom:4px}
+footer{background:var(--cob);color:#c9d4ff;font-size:14px;padding:0 0 28px}
+footer .wrap{border-top:1px solid rgba(255,255,255,.25);padding-top:20px}
+</style>
+<section id="contact">
+  <div class="wrap">
+    <h2>Let’s build something reliable together.</h2>
+    <p>I’m looking for Java full stack and backend roles. Full-time, hybrid or in office, in Hyderabad or anywhere I can relocate to.</p>
+    <div class="cl">
+      <a href="mailto:gottimukkalasanthoshkumar@gmail.com"><small>Email</small>gottimukkalasanthoshkumar@gmail.com</a>
+      <a href="tel:+919121258325"><small>Phone</small>+91 91212 58325</a>
+      <div><small>Location</small>Hyderabad, India</div>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap">© 2026 Santhosh Kumar Gottimukkala</div></footer>
+
+</body>
+</html>
